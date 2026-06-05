@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-My name is Krystal, I am currently the Director for AI Security at the [Institute for Security and Technology](https://securityandtechnology.org/). 
+My name is Krystal, I am currently the Director for AI Security at the [Institute for Security and Technology (IST)](https://securityandtechnology.org/). 
 
 Overview
 ------
