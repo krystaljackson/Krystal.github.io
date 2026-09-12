@@ -7,11 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-My name is Krystal, I am currently the Director for AI Security at the [Institute for Security and Technology (IST)](https://securityandtechnology.org/). 
+I am currently the Director for AI Security Research at the [Institute for Security and Technology (IST)](https://securityandtechnology.org/). I am working on risk thresholds and management for systems capable of [recursive self-improvement (RSI)](https://securityandtechnology.org/recursive-self-improvement-initiative/).
 
 Overview
 ------
-The central challenge in AI governance is moving beyond risk identification to the development of actionable, forward-looking safeguards. We need to build monitoring systems, emergency protocols, and course-correction mechanisms that can evolve with the rapid pace of technological development while accounting for the convergence of risks posed by various emerging technologies. Since 2022, my research has focused on transforming abstract risk concerns into forecastable, governable quantities. My goal is to enable anticipatory intervention rather than retrospective harm assessment. I work primarily on AI-enabled cyber threats, combining probabilistic modeling, threat landscape analysis, and policy framework design in order to bridge the gap between evaluations and real-world governance decisions. 
+The central challenge of AI governance is to move beyond risk identification and develop actionable, forward-looking safeguards. We need monitoring systems, emergency protocols, and course-correction mechanisms that can evolve with the rapid pace of technological development while accounting for the convergence of risks posed by emerging technologies. My research is focused on transforming abstract risk concerns into forecastable, governable quantities. My goal is to enable anticipatory intervention rather than retrospective harm assessment. I work primarily on AI-enabled cyber threats and autonomous systems, combining probabilistic modeling, threat landscape analysis, and policy framework design in order to bridge the gap between evaluations and real-world governance decisions. 
+
 
 
 Past Work
