@@ -27,9 +27,9 @@ author:
   name             : "Krystal Jackson <br /> (クリスタル)"
   pronouns         : # example: "she/her"  
   bio              : "AI, Cybersecurity, Policy"
-  location         : "Pittsburgh, PA"
-  employer         : "UC Berkeley, Center for <br />Long-Term Cybersecurity"
-  email            : "krystal@berkeley.edu" 
+  location         : "Berkeley, CA"
+  employer         : "Institute for Security and Technology (IST)"
+  email            : "krystal@securityandtechnology.org" 
 
   # Academic websites
   academia         : # URL
